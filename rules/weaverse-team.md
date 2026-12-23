@@ -28,6 +28,13 @@ A repository's own AGENTS.md, CLAUDE.md or rules win where they differ from this
 - For a non-default target, use a supported explicit Development link and read it back; do not retarget just to link.
 - Handoff notes go in the PR or issue, within publication authority.
 
+## Comments
+- Write code without comments, and delete the ones in files you edit. Agents and people read the current code.
+- Keep comments a tool reads, such as `oxlint-disable`, `@ts-expect-error`, `@deprecated` and license headers.
+- Keep API docs in published packages, because customers see them in their editor.
+- Before you delete a warning about security, money, data loss or a pinned version, put it in a test or a name.
+- In client and upstream repositories, add none but leave theirs.
+
 ## TypeScript and React (unless the repository says otherwise)
 - Use function declarations, except where a framework convention needs an arrow function.
 - Use named exports; default exports only where required, such as routes or Weaverse sections.
