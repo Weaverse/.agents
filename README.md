@@ -8,7 +8,7 @@ are vendored here. Repository instructions take precedence over the shared team 
 
 | Path | Purpose |
 | --- | --- |
-| `rules/weaverse-team.md` | One short team file: commits, issue-first/single-spec work and coding exceptions |
+| `rules/weaverse-team.md` | One short team file: commits, issue-first/single-spec work, comments and coding exceptions |
 | `skills/` | Four user-started workflows and eight focused engineering playbooks |
 | `scripts/install.sh` | Safe symlink setup and migration; prints actions, never edits settings |
 | `scripts/validate.sh`, `tests/` | Frontmatter, name collisions, size, shell/JSON checks and offline tool tests |
@@ -79,6 +79,7 @@ deploy, mutate data, spend or use a browser beyond the current task's authority.
   repository's own scripts. `/create-pr` is an ordinary request, and `/commit` conventions live in the team file.
 - Six rules become `weaverse-team.md`. Specs are one flat dated file, not README/plan/work-log folders.
   A spec-only PR never closes the implementation issue. Version and changelog belong in the implementation.
+- Code has no comments. The team file lists what stays: comments a tool reads and API docs in published packages.
 - The copied `frontend-design` is removed. Use the licensed upstream version only where needed.
 - `claude-code-hooks.json` becomes the settings example. Manually remove stale Stop/Session hooks and replace
   the unsupported `statusCommand` key with `statusLine`. Old notifier calls still reach the preserved script
